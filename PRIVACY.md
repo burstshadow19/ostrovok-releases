@@ -15,7 +15,7 @@
 - Состояние сети и батареи: значки связи, заряд и мощность зарядки в капсуле.
 
 ## Что хранится
-На телефоне: настройки приложения, список приложений, из которых приходили уведомления и музыка (их имена пакетов, для фильтров в настройках), и короткий служебный журнал событий без текста уведомлений. Все это удаляется вместе с приложением или при очистке его данных.
+На телефоне: настройки приложения, список приложений, из которых приходили уведомления и музыка (их имена пакетов, для фильтров в настройках), и короткий служебный журнал событий без текста уведомлений. Журнал удаляется вместе с приложением или при очистке его данных. Настройки и эти списки (без журнала) с версии 4.91 попадают в резервную копию Android, если она включена на телефоне: она хранится в аккаунте Google пользователя, разработчик ее не видит, и нужна, чтобы настройки вернулись после переустановки или на новом телефоне.
 
 ## Что уходит разработчику
 - Отчет о сбое - автоматически, если приложение упало или зависло: модель и производитель телефона, версия Android, версия Островка, место сбоя в коде, служебный журнал перед сбоем и случайный идентификатор установки (не связан с аккаунтом или номером телефона). Выключается переключателем «Сообщать о сбоях» в разделе Помощь.
@@ -52,7 +52,7 @@ Notifications, the screen and everything else Ostrovok sees to show the capsule 
 - Network and battery state: connection icons, battery level and charging power in the capsule.
 
 ## What is stored
-On the device: the app's settings, the list of apps that posted notifications or played music (their package names, for the filters in settings), and a short diagnostic event log without notification text. All of it is deleted when the app is uninstalled or its data is cleared.
+On the device: the app's settings, the list of apps that posted notifications or played music (their package names, for the filters in settings), and a short diagnostic event log without notification text. The log is deleted when the app is uninstalled or its data is cleared. Since version 4.91 the settings and these lists (not the log) are included in Android's own backup if it is turned on on the phone: it is kept in the user's Google account, the developer cannot see it, and it brings the settings back after a reinstall or on a new phone.
 
 ## What is sent to the developer
 - Crash report - automatically when the app crashes or freezes: phone make and model, Android version, app version, where in the code it failed, the diagnostic log before the crash and a random installation ID (not linked to any account or phone number). Can be turned off with the "Сообщать о сбоях" (report crashes) switch in Help.
