@@ -1,14 +1,14 @@
-# Островок - политика конфиденциальности
+# Lumi - политика конфиденциальности
 
-Действует с 28 ноября 2026 г. (версия 4.90 и новее). Приложение: Островок (`com.paperisland.app`).
+Действует с 28 ноября 2026 г. (версия 4.90 и новее). Приложение: Lumi, раньше называлось «Островок» (`com.paperisland.app`).
 Связь с разработчиком: burstshadow19@gmail.com.
 
 ## Коротко
-Уведомления, экран и все, что Островок видит ради капсулы, обрабатываются только на телефоне и никуда не уходят. Рекламы и аналитики нет. Разработчику уходят только отчеты о сбоях (автоматически, можно выключить) и отчет диагностики, если пользователь сам нажмет «Отправить разработчику». В них нет текстов уведомлений, имен, номеров и аккаунтов.
+Уведомления, экран и все, что Lumi видит ради капсулы, обрабатываются только на телефоне и никуда не уходят. Рекламы нет, за тем, как ты пользуешься приложением, никто не следит. Разработчику уходят только отчеты о сбоях (автоматически, можно выключить) и отчет диагностики, если пользователь сам нажмет «Отправить разработчику». В них нет текстов уведомлений, имен, номеров и аккаунтов.
 
-## Что Островок видит и зачем
+## Что Lumi видит и зачем
 - Уведомления (доступ к уведомлениям, включает пользователь в настройках Android): заголовок и текст уведомлений, название приложения, сведения о звонке, трек и обложка из плеера. Нужны, чтобы показать в капсуле музыку, звонок, сообщение, таймер или поездку. Не сохраняются и не передаются.
-- Спецвозможности (AccessibilityService, включает пользователь в настройках Android): только то, какие окна сейчас на экране и какое приложение открыто. Нужны, чтобы рисовать капсулу поверх строки состояния, прятать ее при открытой шторке и видео на весь экран, не повторять музыку или звонок, когда они и так открыты, и открывать шторку свайпом. Текст на экране и в приложениях Островок не читает и ничего не нажимает за пользователя.
+- Спецвозможности (AccessibilityService, включает пользователь в настройках Android): только то, какие окна сейчас на экране и какое приложение открыто. Скриншот и блокировку экрана служба делает только по нажатию пользователя в капсуле (быстрые кнопки или жест, который он сам настроил). Нужны, чтобы рисовать капсулу поверх строки состояния, прятать ее при открытой шторке и видео на весь экран, не повторять музыку или звонок, когда они и так открыты, и открывать шторку свайпом. Текст на экране и в приложениях Lumi не читает и ничего не нажимает за пользователя.
 - Календарь (только если пользователь разрешит): название и время ближайшей встречи, чтобы напомнить о ней за 15 минут.
 - Bluetooth (только если пользователь разрешит): уровень заряда подключенных наушников.
 - Звонки (только если пользователь разрешит): ответить на звонок или сбросить его по нажатию в капсуле, когда Android скрыл кнопки звонилки.
@@ -18,7 +18,7 @@
 На телефоне: настройки приложения, список приложений, из которых приходили уведомления и музыка (их имена пакетов, для фильтров в настройках), и короткий служебный журнал событий без текста уведомлений. Журнал удаляется вместе с приложением или при очистке его данных. Настройки и эти списки (без журнала) с версии 4.91 попадают в резервную копию Android, если она включена на телефоне: она хранится в аккаунте Google пользователя, разработчик ее не видит, и нужна, чтобы настройки вернулись после переустановки или на новом телефоне.
 
 ## Что уходит разработчику
-- Отчет о сбое - автоматически, если приложение упало или зависло: модель и производитель телефона, версия Android, версия Островка, место сбоя в коде, служебный журнал перед сбоем и случайный идентификатор установки (не связан с аккаунтом или номером телефона). Выключается переключателем «Сообщать о сбоях» в разделе Помощь.
+- Отчет о сбое - автоматически, если приложение упало или зависло: модель и производитель телефона, версия Android, версия Lumi, место сбоя в коде, служебный журнал перед сбоем и случайный идентификатор установки (не связан с аккаунтом или номером телефона). Выключается переключателем «Сообщать о сбоях» в разделе Помощь.
 - Отчет диагностики - только когда пользователь сам нажмет «Отправить разработчику» в разделе Помощь: то же, плюс размеры экрана и выреза камеры, состояние островка, служебный журнал (какое приложение прислало уведомление или играет музыку - имя пакета, и что сделал островок) и комментарий, если пользователь его напишет.
 В отчетах нет текстов и заголовков уведомлений, имен, номеров телефонов, содержимого экрана, местоположения и аккаунтов.
 
@@ -35,17 +35,17 @@
 
 ---
 
-# Ostrovok - Privacy Policy
+# Lumi - Privacy Policy
 
-Effective November 28, 2026 (version 4.90 and later). App: Ostrovok / Островок (`com.paperisland.app`).
+Effective November 28, 2026 (version 4.90 and later). App: Lumi, formerly Ostrovok (Островок) (`com.paperisland.app`).
 Contact: burstshadow19@gmail.com.
 
 ## In short
-Notifications, the screen and everything else Ostrovok sees to show the capsule are processed on the device only and never leave it. There are no ads and no analytics. The developer receives only crash reports (automatic, can be turned off) and a diagnostic report when the user taps "Send to developer". They contain no notification text, names, phone numbers or accounts.
+Notifications, the screen and everything else Lumi sees to show the capsule are processed on the device only and never leave it. There are no ads and no usage tracking. The developer receives only crash reports (automatic, can be turned off) and a diagnostic report when the user taps "Send to developer". They contain no notification text, names, phone numbers or accounts.
 
 ## What the app sees and why
 - Notifications (notification access, enabled by the user in Android settings): notification title and text, app name, call details, the current track and its cover. Used only to show music, calls, messages, timers or rides in the capsule. Not stored or shared.
-- Accessibility (AccessibilityService, enabled by the user in Android settings): only which windows are on screen and which app is in front. Used to draw the capsule above the status bar, hide it while the notification shade or full-screen video is open, avoid repeating music or a call when that app is already open, and open the shade on a swipe. The app does not read on-screen text and does not perform actions on the user's behalf.
+- Accessibility (AccessibilityService, enabled by the user in Android settings): only which windows are on screen and which app is in front. It takes a screenshot or locks the screen only when the user taps that in the capsule (quick buttons or a gesture they set up). Used to draw the capsule above the status bar, hide it while the notification shade or full-screen video is open, avoid repeating music or a call when that app is already open, and open the shade on a swipe. The app does not read on-screen text and does not perform actions on the user's behalf.
 - Calendar (only if the user allows it): title and time of the next meeting, for a reminder 15 minutes before.
 - Bluetooth (only if the user allows it): battery level of connected headphones.
 - Phone calls (only if the user allows it): answer or end a call when the user taps the capsule and Android has hidden the dialer's own buttons.
