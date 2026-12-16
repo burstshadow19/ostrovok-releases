@@ -21,7 +21,7 @@
 
 ## Что уходит разработчику
 - Отчет о сбое - автоматически, если приложение упало или зависло: модель и производитель телефона, версия Android, версия Lumi, место сбоя в коде, служебный журнал перед сбоем и случайный идентификатор установки (не связан с аккаунтом или номером телефона). Выключается переключателем «Сообщать о сбоях» в разделе Помощь.
-- Отчет диагностики - только когда пользователь сам нажмет «Отправить разработчику» в разделе Помощь: то же, плюс размеры экрана и выреза камеры, состояние островка, служебный журнал (какое приложение прислало уведомление или играет музыку - имя пакета, и что сделал островок) и комментарий, если пользователь его напишет.
+- Отчет диагностики - только когда пользователь сам нажмет «Отправить разработчику» в разделе Помощь: то же, плюс размеры экрана и выреза камеры, состояние капсулы, служебный журнал (какое приложение прислало уведомление или играет музыку - имя пакета, и что сделала капсула) и комментарий, если пользователь его напишет.
 В отчетах нет текстов и заголовков уведомлений, имен, номеров телефонов, содержимого экрана, местоположения и аккаунтов.
 
 Отчеты хранятся в Google Firebase (Crashlytics и Cloud Firestore, Google LLC) и используются только для поиска и исправления ошибок. Передача шифруется (HTTPS). Отчеты хранятся до 90 дней, затем удаляются. Удалить отчеты раньше можно, написав на почту разработчика.
@@ -62,14 +62,14 @@ Notifications, the screen and everything else Lumi sees to show the capsule are 
 On the device: the app's settings, the list of apps that posted notifications or played music (their package names, for the filters in settings), and a short diagnostic event log without notification text. The log is deleted when the app is uninstalled or its data is cleared. Since version 4.91 the settings and these lists (not the log) are included in Android's own backup if it is turned on on the phone: it is kept in the user's Google account, the developer cannot see it, and it brings the settings back after a reinstall or on a new phone.
 
 ## What is sent to the developer
-- Crash report - automatically when the app crashes or freezes: phone make and model, Android version, app version, where in the code it failed, the diagnostic log before the crash and a random installation ID (not linked to any account or phone number). Can be turned off with the "Сообщать о сбоях" (report crashes) switch in Help.
-- Diagnostic report - only when the user taps "Отправить разработчику" (send to developer) in Help: the same, plus the screen and camera cutout sizes, the island's state, the diagnostic log (which app posted a notification or plays music - its package name - and what the island did) and the user's comment, if any.
+- Crash report - automatically when the app crashes or freezes: phone make and model, Android version, app version, where in the code it failed, the diagnostic log before the crash and a random installation ID (not linked to any account or phone number). Can be turned off with the "Report crashes" switch in Help.
+- Diagnostic report - only when the user taps "Send to developer" in Help: the same, plus the screen and camera cutout sizes, the capsule's state, the diagnostic log (which app posted a notification or plays music - its package name - and what the capsule did) and the user's comment, if any.
 Reports contain no notification text or titles, names, phone numbers, screen content, location or accounts.
 
 Reports are stored in Google Firebase (Crashlytics and Cloud Firestore, Google LLC) and used only to find and fix bugs. They are sent encrypted (HTTPS), kept for up to 90 days and then deleted. To have them deleted sooner, email the developer.
 
 ## Deleting your data
-Everything stored on the phone is deleted when Lumi is uninstalled or its data is cleared in Android settings. Reports already sent to the developer are deleted on their own after 90 days. To have them deleted sooner, email burstshadow19@gmail.com with the subject "Delete my Lumi data", your phone model and roughly when you installed Lumi: the developer deletes the reports from that phone and replies by email. To stop new crash reports, turn off "Сообщать о сбоях" (report crashes) in Help.
+Everything stored on the phone is deleted when Lumi is uninstalled or its data is cleared in Android settings. Reports already sent to the developer are deleted on their own after 90 days. To have them deleted sooner, email burstshadow19@gmail.com with the subject "Delete my Lumi data", your phone model and roughly when you installed Lumi: the developer deletes the reports from that phone and replies by email. To stop new crash reports, turn off "Report crashes" in Help.
 
 ## Sharing with third parties
 None. Data is not sold or shared with third parties, except Google as the storage provider (Firebase).
