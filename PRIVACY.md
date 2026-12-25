@@ -21,7 +21,7 @@
 
 ## Что уходит разработчику
 - Отчет о сбое - автоматически, если приложение упало или зависло: модель и производитель телефона, версия Android, версия Lumi, место сбоя в коде, служебный журнал перед сбоем и случайный идентификатор установки (не связан с аккаунтом или номером телефона). Выключается переключателем «Сообщать о сбоях» в разделе Помощь.
-- Отчет диагностики - только когда пользователь сам нажмет «Отправить разработчику» в разделе Помощь: то же, плюс размеры экрана и выреза камеры, состояние капсулы, служебный журнал (какое приложение прислало уведомление или играет музыку - имя пакета, и что сделала капсула) и комментарий, если пользователь его напишет.
+- Отчет диагностики - только когда пользователь сам нажмет «Отправить разработчику» в разделе Помощь: то же, плюс размеры экрана и выреза камеры, состояние капсулы, служебный журнал (какое приложение прислало уведомление или играет музыку - имя пакета, и что сделала капсула) и причина и комментарий, если пользователь их укажет.
 В отчетах нет текстов и заголовков уведомлений, имен, номеров телефонов, содержимого экрана, местоположения и аккаунтов.
 
 Отчеты хранятся в Google Firebase (Crashlytics и Cloud Firestore, Google LLC) и используются только для поиска и исправления ошибок. Передача шифруется (HTTPS). Отчеты хранятся до 90 дней, затем удаляются. Удалить отчеты раньше можно, написав на почту разработчика.
@@ -63,7 +63,7 @@ On the device: the app's settings, the list of apps that posted notifications or
 
 ## What is sent to the developer
 - Crash report - automatically when the app crashes or freezes: phone make and model, Android version, app version, where in the code it failed, the diagnostic log before the crash and a random installation ID (not linked to any account or phone number). Can be turned off with the "Report crashes" switch in Help.
-- Diagnostic report - only when the user taps "Send to developer" in Help: the same, plus the screen and camera cutout sizes, the capsule's state, the diagnostic log (which app posted a notification or plays music - its package name - and what the capsule did) and the user's comment, if any.
+- Diagnostic report - only when the user taps "Send to developer" in Help: the same, plus the screen and camera cutout sizes, the capsule's state, the diagnostic log (which app posted a notification or plays music - its package name - and what the capsule did) and the reason and comment, if the user gives them.
 Reports contain no notification text or titles, names, phone numbers, screen content, location or accounts.
 
 Reports are stored in Google Firebase (Crashlytics and Cloud Firestore, Google LLC) and used only to find and fix bugs. They are sent encrypted (HTTPS), kept for up to 90 days and then deleted. To have them deleted sooner, email the developer.
