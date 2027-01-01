@@ -1,10 +1,10 @@
 # Lumi - политика конфиденциальности
 
-Действует с 28 ноября 2026 г. (версия 4.90 и новее). Приложение: Lumi, раньше называлось «Островок» (`com.paperisland.app`).
+Обновлено 27 декабря 2026 г., для версии 6.5 и новее. В версиях 4.90-6.4 все то же, только отметок о первых шагах нет. Приложение: Lumi, раньше называлось «Островок» (`com.paperisland.app`).
 Связь с разработчиком: burstshadow19@gmail.com.
 
 ## Коротко
-Уведомления, экран и все, что Lumi видит ради капсулы, обрабатываются только на телефоне и никуда не уходят. Рекламы нет, за тем, как ты пользуешься приложением, никто не следит. Разработчику уходят только отчеты о сбоях (автоматически, можно выключить) и отчет диагностики, если пользователь сам нажмет «Отправить разработчику». В них нет текстов уведомлений, имен, номеров и аккаунтов.
+Уведомления, экран и все, что Lumi видит ради капсулы, обрабатываются только на телефоне и никуда не уходят. Рекламы нет. Разработчику уходят только отчеты о сбоях и, первые дни после установки, безымянные отметки, до какого шага настройки дошло дело (и то и другое автоматически, выключается одним переключателем), а еще отчет диагностики, если пользователь сам нажмет «Отправить разработчику». Нигде в них нет текстов уведомлений, имен, номеров и аккаунтов.
 
 ## Что Lumi видит и зачем
 - Уведомления (доступ к уведомлениям, включает пользователь в настройках Android): заголовок и текст уведомлений, название приложения, сведения о звонке, трек и обложка из плеера. Нужны, чтобы показать в капсуле музыку, звонок, сообщение, таймер или поездку. На телефон не записываются и не передаются. Недавние сообщения чата (текст, имя, фото из уведомления) и ответы, отправленные из капсулы, Lumi до суток держит в оперативной памяти, чтобы показать переписку в карточке: после перезапуска Lumi или телефона их нет. Если в сообщении есть код подтверждения, Lumi кладет его в буфер обмена только по нажатию «Копировать» в капсуле.
@@ -22,12 +22,13 @@
 ## Что уходит разработчику
 - Отчет о сбое - автоматически, если приложение упало или зависло: модель и производитель телефона, версия Android, версия Lumi, место сбоя в коде, служебный журнал перед сбоем и случайный идентификатор установки (не связан с аккаунтом или номером телефона). Выключается переключателем «Сообщать о сбоях» в разделе Помощь.
 - Отчет диагностики - только когда пользователь сам нажмет «Отправить разработчику» в разделе Помощь: то же, плюс размеры экрана и выреза камеры, состояние капсулы, служебный журнал (какое приложение прислало уведомление или играет музыку - имя пакета, и что сделала капсула) и причина и комментарий, если пользователь их укажет.
-В отчетах нет текстов и заголовков уведомлений, имен, номеров телефонов, содержимого экрана, местоположения и аккаунтов.
+- Отметки о первых шагах - автоматически, только у новых установок и только первые 10 дней, каждая один раз: Lumi открыли, посмотрели на капсулу, перешли в настройки, включили спецвозможности, включили доступ к уведомлениям, закончили или отложили настройку, капсула работает через день и через неделю после установки. В отметке: сам шаг, время, версия Lumi, производитель телефона, версия Android, язык и откуда поставлен Lumi (Google Play или нет). Идентификатора установки в ней нет, и связать отметки между собой или с телефоном нельзя: они нужны, чтобы посчитать, на каком шаге люди бросают настройку. Выключаются тем же переключателем «Сообщать о сбоях».
+Нигде в этом нет текстов и заголовков уведомлений, имен, номеров телефонов, содержимого экрана, местоположения и аккаунтов.
 
-Отчеты хранятся в Google Firebase (Crashlytics и Cloud Firestore, Google LLC) и используются только для поиска и исправления ошибок. Передача шифруется (HTTPS). Отчеты хранятся до 90 дней, затем удаляются. Удалить отчеты раньше можно, написав на почту разработчика.
+Отчеты и отметки хранятся в Google Firebase (Crashlytics и Cloud Firestore, Google LLC). Отчеты нужны только для поиска и исправления ошибок, отметки - только чтобы сделать первую настройку проще. Передача шифруется (HTTPS). И те и другие хранятся до 90 дней, затем удаляются. Удалить отчеты раньше можно, написав на почту разработчика.
 
 ## Как удалить данные
-Все, что хранится на телефоне, удаляется вместе с приложением или кнопкой «Очистить данные» в настройках Android. Отчеты, которые уже ушли разработчику, удаляются сами через 90 дней. Чтобы удалить их раньше, достаточно написать на burstshadow19@gmail.com с темой «Удалить мои данные Lumi» и указать модель телефона и примерно, когда Lumi был установлен: разработчик удалит отчеты с этого телефона и ответит письмом. Чтобы новые отчеты о сбоях не уходили, есть переключатель «Сообщать о сбоях» в разделе Помощь.
+Все, что хранится на телефоне, удаляется вместе с приложением или кнопкой «Очистить данные» в настройках Android. Отчеты, которые уже ушли разработчику, удаляются сами через 90 дней. Чтобы удалить их раньше, достаточно написать на burstshadow19@gmail.com с темой «Удалить мои данные Lumi» и указать модель телефона и примерно, когда Lumi был установлен: разработчик удалит отчеты с этого телефона и ответит письмом. Отметки о первых шагах по письму не найти, потому что в них не сказано, чьи они: они тоже удаляются сами через 90 дней. Чтобы новые отчеты о сбоях и отметки не уходили, есть переключатель «Сообщать о сбоях» в разделе Помощь.
 
 ## Передача третьим лицам
 Нет. Данные не продаются и не передаются третьим лицам, кроме Google как поставщика хранения (Firebase).
@@ -42,11 +43,11 @@
 
 # Lumi - Privacy Policy
 
-Effective November 28, 2026 (version 4.90 and later). App: Lumi, formerly Ostrovok (Островок) (`com.paperisland.app`).
+Updated December 27, 2026, for version 6.5 and later. Versions 4.90 to 6.4 work the same way, but send no setup marks. App: Lumi, formerly Ostrovok (Островок) (`com.paperisland.app`).
 Contact: burstshadow19@gmail.com.
 
 ## In short
-Notifications, the screen and everything else Lumi sees to show the capsule are processed on the device only and never leave it. There are no ads and no usage tracking. The developer receives only crash reports (automatic, can be turned off) and a diagnostic report when the user taps "Send to developer". They contain no notification text, names, phone numbers or accounts.
+Notifications, the screen and everything else Lumi sees to show the capsule are processed on the device only and never leave it. There are no ads. The developer receives only crash reports and, in the first days after installing, anonymous marks of how far the setup got (both automatic, one switch turns them off), and a diagnostic report when the user taps "Send to developer". None of them contain notification text, names, phone numbers or accounts.
 
 ## What the app sees and why
 - Notifications (notification access, enabled by the user in Android settings): notification title and text, app name, call details, the current track and its cover. Used only to show music, calls, messages, timers or rides in the capsule. Not written to storage and not shared. Recent chat messages (text, name and photo from the notification) and replies sent from the capsule are held in memory for up to a day to show the chat on the card; once Lumi or the phone restarts, they are gone. If a message contains a verification code, Lumi puts it on the clipboard only when the user taps "Copy" in the capsule.
@@ -64,12 +65,13 @@ On the device: the app's settings, the list of apps that posted notifications or
 ## What is sent to the developer
 - Crash report - automatically when the app crashes or freezes: phone make and model, Android version, app version, where in the code it failed, the diagnostic log before the crash and a random installation ID (not linked to any account or phone number). Can be turned off with the "Report crashes" switch in Help.
 - Diagnostic report - only when the user taps "Send to developer" in Help: the same, plus the screen and camera cutout sizes, the capsule's state, the diagnostic log (which app posted a notification or plays music - its package name - and what the capsule did) and the reason and comment, if the user gives them.
-Reports contain no notification text or titles, names, phone numbers, screen content, location or accounts.
+- Setup marks - automatic, only from new installs and only in the first 10 days, each one sent once: Lumi was opened, the capsule was tried, the settings were opened, accessibility was turned on, notification access was turned on, the setup was finished or put off, the capsule still works a day and a week after installing. A mark holds the step, the time, the Lumi version, the phone's make, the Android version, the language and whether Lumi came from Google Play. It has no installation ID, and marks cannot be linked to each other or to a phone: they are there to count at which step people give up on the setup. The same "Report crashes" switch turns them off.
+None of this contains notification text or titles, names, phone numbers, screen content, location or accounts.
 
-Reports are stored in Google Firebase (Crashlytics and Cloud Firestore, Google LLC) and used only to find and fix bugs. They are sent encrypted (HTTPS), kept for up to 90 days and then deleted. To have them deleted sooner, email the developer.
+Reports and marks are stored in Google Firebase (Crashlytics and Cloud Firestore, Google LLC). Reports are used only to find and fix bugs, marks only to make the first setup easier. Both are sent encrypted (HTTPS), kept for up to 90 days and then deleted. To have them deleted sooner, email the developer.
 
 ## Deleting your data
-Everything stored on the phone is deleted when Lumi is uninstalled or its data is cleared in Android settings. Reports already sent to the developer are deleted on their own after 90 days. To have them deleted sooner, email burstshadow19@gmail.com with the subject "Delete my Lumi data", your phone model and roughly when you installed Lumi: the developer deletes the reports from that phone and replies by email. To stop new crash reports, turn off "Report crashes" in Help.
+Everything stored on the phone is deleted when Lumi is uninstalled or its data is cleared in Android settings. Reports already sent to the developer are deleted on their own after 90 days. To have them deleted sooner, email burstshadow19@gmail.com with the subject "Delete my Lumi data", your phone model and roughly when you installed Lumi: the developer deletes the reports from that phone and replies by email. Setup marks cannot be found that way, since nothing in them says whose they are: they are deleted on their own after 90 days too. To stop new crash reports and marks, turn off "Report crashes" in Help.
 
 ## Sharing with third parties
 None. Data is not sold or shared with third parties, except Google as the storage provider (Firebase).
